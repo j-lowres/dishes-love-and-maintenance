@@ -1,0 +1,23 @@
+@font-face {
+  font-family: "ABCRepro-Medium";
+  font-weight: normal;
+  font-style: normal;
+  font-display: auto;
+  src: url("../fonts/ABCRepro-Medium-Trial.woff") format("woff"), url("../fonts/ABCRepro-Medium-Trial.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "PPEditorialOld-Ultralight";
+  font-weight: normal;
+  font-style: normal;
+  font-display: auto;
+  src: url("../fonts/PPEditorialOld-Ultralight.woff2") format("woff2")
+}
+
+@font-face {
+  font-family: "PPEditorialOld-Regular";
+  font-weight: normal;
+  font-style: normal;
+  font-display: auto;
+  src: url("../fonts/PPEditorialOld-Regular.woff2") format("woff2")
+}

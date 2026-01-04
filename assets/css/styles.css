@@ -1,0 +1,418 @@
+html, body {
+  height: 100%;
+  overflow-y: auto;
+}
+
+body {
+  margin: 0;
+  background-image: radial-gradient(rgb(240, 241, 229), rgb(226, 226, 226));
+  scroll-snap-type: y mandatory; 
+  scroll-snap-stop: always;
+  scroll-padding: 0;
+  
+}
+
+section {
+  scroll-snap-align: center;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-bottom: 40%;
+}
+
+h1 {
+  margin: 5;
+  color: #000000;
+  /* mix-blend-mode: difference; */
+  display: block;
+  text-align: center;
+  font:  120px PPEditorialOld-Regular;
+  /* letter-spacing: -5px; */
+  position: relative;
+  z-index: 80;
+ line-height: 90%;
+}
+
+#abstract {
+  color: #000000;
+  /* mix-blend-mode: difference; */
+  display: block;
+  font:  22px PPEditorialOld-Regular;
+  /* letter-spacing: -1px; */
+  padding-left: 200px;
+  padding-right: 200px;
+  position: relative;
+  z-index: 80;
+  column-count: 2;
+}
+
+#quote {
+  color: #000000;
+  /* mix-blend-mode: difference; */
+  display: block;
+  font: 30px PPEditorialOld-Regular;
+  padding-left: 170px;
+  padding-right: 20px;
+  position: relative;
+  z-index: 80;
+}
+
+
+#quotetitle {
+  color: #000000;
+  /* mix-blend-mode: difference; */
+  display: block;
+  font: 30px PPEditorialOld-Regular;
+  padding-left:0px;
+  padding-right: 20px;
+  padding-bottom: 400px;
+  position: relative;
+  z-index: 80;
+  rotate: -45deg;
+}
+
+p {
+  position: relative;
+  /* text-shadow: 0 0 9px rgb(37, 37, 37); */
+  color: #000000;
+  /* mix-blend-mode: difference; */
+  display: block;
+  font: 30px PPEditorialOld-Regular;
+  line-height: 1.15;
+  padding-left: 200px;
+  padding-right: 200px;
+  z-index: 80;
+  padding-top: 10px;
+  /* padding-bottom: 10px; */
+  
+
+}
+
+/*.paramargin {
+  margin-left: 50px;
+} */
+
+.margin {
+  display: inline-block;
+  margin-left: 100px;
+}
+
+#sink {
+  position: absolute;
+  height: 100px;
+  top: 300px;
+  left: 20px;
+  z-index: 90;
+  mix-blend-mode:hard-light;
+}
+
+#sponge{
+  position: absolute;
+  height: 100px;
+  top: 300px;
+  right: 20px;
+  z-index: 90;
+  mix-blend-mode: hard-light;
+
+}
+
+#Amarcord {
+  position: relative;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  z-index: 80;
+}
+
+#Stranger {
+  position: relative;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  z-index: 80;
+}
+
+#Lumiere {
+  position: relative;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  z-index: 80;
+}
+
+#Alessandro {
+  position: relative;
+  width: 100%;
+  height: auto;
+  /* padding-top: 5%; */
+  object-fit: cover;
+  z-index: 80;
+}
+
+
+#Aftersun {
+  position: relative;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  z-index: 80;
+}
+
+.figure {
+  color: #000000;
+  /* mix-blend-mode: difference; */
+  display: block;
+  font: 18px PPEditorialOld-Regular;
+  letter-spacing: -1px;
+  padding-left: 200px;
+  padding-right: 200px;
+  padding-bottom: 50px;
+  position: relative;
+  z-index: 80;
+}
+
+#cutup {
+  position: relative;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  /* padding-top: 100px; */
+  z-index: 80;
+}
+
+.cutupsecond {
+  position: relative;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  z-index: 80;
+}
+
+#paperline-top {
+  position: relative;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  z-index: 80;
+  /* margin-top: 30; */
+}
+
+
+#sources {
+  color: #000000;
+  /* mix-blend-mode: difference; */
+  display: block;
+  font: 22px PPEditorialOld-Regular;
+  letter-spacing: -1px;
+  padding-left: 200px;
+  padding-right: 200px;
+  padding-bottom: 100px;
+  position: relative;
+  z-index: 80;
+  column-count: 2;
+}
+
+#endnotes {
+  color: #000000;
+  /* mix-blend-mode: difference; */
+  display: block;
+  font: 20px PPEditorialOld-Regular;
+  letter-spacing: -1px;
+  padding-left: 200px;
+  padding-right: 200px;
+  padding-bottom: 50px;
+  position: relative;
+  z-index: 80;
+}
+
+
+#myVideo {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  min-width: 10px;
+  z-index: 90;
+  /* pointer-events: none; */
+  mix-blend-mode: hard-light;
+}
+
+@media (max-width: 600px) {
+  body {
+    margin: 0;
+  }
+
+  h1 {
+    color: #000000;
+    /* mix-blend-mode: difference; */
+    display: block;
+    text-align: center;
+    font: 40px PPEditorialOld-Regular;
+    text-transform: uppercase;
+    letter-spacing: -2px;
+    /* padding-left: 200px;
+          padding-right: 200px; */
+    padding-bottom: 50px;
+    position: relative;
+    z-index: 80;
+  }
+
+  #abstract {
+    color: #000000;
+    /* mix-blend-mode: difference; */
+    display: block;
+    font:  15px PPEditorialOld-Regular;
+    line-height: 1.1;
+    letter-spacing: -1px;
+    margin-top: 100px;
+    padding-left: 10px;
+    padding-right: 10px;
+    /* padding-bottom: 50px; */
+    position: relative;
+    z-index: 80;
+    column-count: 2;
+  }
+
+  p {
+    position: relative;
+    /* text-shadow: 0 0 9px rgb(37, 37, 37); */
+    color: #000000;
+    /* mix-blend-mode: difference; */
+    display: block;
+    font:  20px PPEditorialOld-Regular;
+    letter-spacing: -1px;
+    margin-top: 10px;
+    padding: 0 10 0 10;
+    z-index: 80;
+  }
+
+  #quote {
+    color: #000000;
+    /* mix-blend-mode: difference; */
+    display: block;
+    font:  30px PPEditorialOld-Regular;
+    letter-spacing: -1px;
+    padding: 0 10 0 10;
+    position: relative;
+    z-index: 80;
+  }
+
+  .margin {
+    display: inline-block;
+    margin-left: 30;
+  }
+
+  #Amarcord {
+    position: relative;
+    width: 100vw;
+    height: auto;
+    object-fit: cover;
+    z-index: 80;
+  }
+
+  #Stranger {
+    position: relative;
+    width: 100vw;
+    height: auto;
+    object-fit: cover;
+    z-index: 80;
+  }
+
+  #Lumiere {
+    position: relative;
+    width: 100vw;
+    height: auto;
+    object-fit: cover;
+    z-index: 80;
+  }
+
+  #Alessandro {
+    position: relative;
+    width: 100vw;
+    height: auto;
+    padding-top: 5%;
+    object-fit: cover;
+    z-index: 80;
+  }
+
+  #Aftersun {
+    position: relative;
+    width: 100vw;
+    height: auto;
+    object-fit: cover;
+    z-index: 80;
+  }
+
+  .figure {
+    color: #ffffff;
+    /* mix-blend-mode: difference; */
+    display: block;
+    font:  12px PPEditorialOld-Regular;
+    letter-spacing: -1px;
+    margin-bottom: 50px;
+    padding: 0 0 0 10;
+    position: relative;
+    z-index: 80;
+  }
+
+  #cutup {
+    position: relative;
+    width: 100vw;
+    height: auto;
+    object-fit: cover;
+    z-index: 80;
+    padding: 0;
+  }
+
+  .cutupsecond {
+    position: relative;
+    width: 100vw;
+    height: auto;
+    object-fit: cover;
+    z-index: 80;
+  }
+
+  #paperline-top {
+    position: relative;
+    width: 100vw;
+    height: auto;
+    object-fit: cover;
+    z-index: 80;
+  }
+
+  #sources {
+    color: #ffffff;
+    /* mix-blend-mode: difference; */
+    display: block;
+    font:  12px PPEditorialOld-Regular;
+    letter-spacing: -1px;
+    padding: 0 10px 0 10px;
+    margin-top: 0;
+    margin-bottom: 50px;
+    position: relative;
+    z-index: 80;
+    column-count: 2;
+  }
+
+  #endnotes {
+    color: #0c3c72;
+    /* mix-blend-mode: difference; */
+    display: block;
+    font: 12px PPEditorialOld-Regular;
+    letter-spacing: -1px;
+    padding: 0 10px 10px 10px;
+    position: relative;
+    z-index: 80;
+  }
+
+  video {
+    width: 100vw;
+    height: 100vh;
+    object-fit: cover;
+    position: fixed;
+    top: 0;
+    left: 0;
+    opacity: 0;
+  }
+}
